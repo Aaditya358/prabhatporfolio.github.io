@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya | 3D & VFX Artist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        /* CSS for High-End Studio Feel */
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        /* The Hook: Big Bold Typography */
+        .hero-title {
+            line-height: 0.85;
+            letter-spacing: -0.05em;
+        }
+
+        /* Outline Text Style */
+        .text-outline {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+            color: transparent;
+        }
+
+        /* Work Cards Hover Effect */
+        .work-card {
+            transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .img-box {
+            position: relative;
+            overflow: hidden;
+            background-color: #111;
+            aspect-ratio: 16/9;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%); /* Initial Hook: Focused on form */
+            transition: transform 0.8s ease, filter 0.5s ease;
+        }
+
+        .work-card:hover img {
+            filter: grayscale(0%); /* Reveal color on hover */
+            transform: scale(1.05);
+        }
+
+        /* Navigation Style */
+        nav a {
+            transition: opacity 0.3s;
+        }
+        nav a:hover {
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 p-8 flex justify-between items-center mix-blend-difference uppercase text-[10px] font-bold tracking-[0.3em]">
+        <div>Aditya</div>
+        <div class="space-x-8">
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="h-screen flex flex-col justify-center px-8 md:px-20">
+        <p class="text-[10px] uppercase tracking-[0.5em] text-zinc-500 mb-6 font-bold">Based in India</p>
+        <h1 class="hero-title text-6xl md:text-[10rem] font-black uppercase">
+            I BUILD <br> <span class="text-outline">VISUALS.</span>
+        </h1>
+        <div class="mt-12 max-w-lg">
+            <p class="text-zinc-400 text-lg leading-relaxed">
+                3D Generalist & VFX Artist specializing in engaging content that attracts and compels audiences to watch till the end[cite: 9, 13].
+            </p>
+        </div>
+    </section>
+
+    <section id="work" class="py-32 px-8 md:px-20 border-t border-zinc-900 bg-black">
+        <div class="flex justify-between items-end mb-20">
+            <h2 class="text-4xl md:text-7xl font-black uppercase tracking-tighter">Selected <br> <span class="text-outline">Archive.</span></h2>
+            <p class="text-zinc-600 text-[10px] uppercase font-bold tracking-widest hidden md:block">Scroll to explore</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24">
+            
+            <div class="work-card">
+                <div class="img-box mb-6">
+                    <img src="https://images.unsplash.com/photo-1614850715649-1d0106293bd1?q=80&w=1470&auto=format&fit=crop" alt="Neon Dystopia">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-2xl font-bold uppercase tracking-tighter">Neon Dystopia</h3>
+                        <p class="text-[10px] text-zinc-600 font-bold uppercase tracking-widest mt-2">#Blender #Octane</p>
+                    </div>
+                    <div class="text-xl">↗</div>
+                </div>
+            </div>
+
+            <div class="work-card">
+                <div class="img-box mb-6">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1470&auto=format&fit=crop" alt="Reality Warp">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-2xl font-bold uppercase tracking-tighter">Reality Warp</h3>
+                        <p class="text-[10px] text-zinc-600 font-bold uppercase tracking-widest mt-2">#AfterEffects #Tracking</p>
+                    </div>
+                    <div class="text-xl">↗</div>
+                </div>
+            </div>
+
+            <div class="work-card">
+                <div class="img-box mb-6">
+                    <img src="https://images.unsplash.com/photo-1492619334760-22402c01ca94?q=80&w=1471&auto=format&fit=crop" alt="Kinetic Type">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-2xl font-bold uppercase tracking-tighter">Kinetic Type</h3>
+                        <p class="text-[10px] text-zinc-600 font-bold uppercase tracking-widest mt-2">#PremierePro #Motion</p>
+                    </div>
+                    <div class="text-xl">↗</div>
+                </div>
+            </div>
+
+            <div class="work-card">
+                <div class="img-box mb-6">
+                    <img src="https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?q=80&w=1470&auto=format&fit=crop" alt="Stylized Hero">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-2xl font-bold uppercase tracking-tighter">Stylized Hero</h3>
+                        <p class="text-[10px] text-zinc-600 font-bold uppercase tracking-widest mt-2">#Blender #ZBrush</p>
+                    </div>
+                    <div class="text-xl">↗</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about" class="py-40 px-8 md:px-20">
+        <div class="grid md:grid-cols-2 gap-20">
+            <h2 class="text-4xl font-black uppercase tracking-tighter">Since 2020.</h2>
+            <div class="text-xl text-zinc-400 leading-relaxed space-y-8">
+                <p>
+                    I have dedicated myself to mastering the 3D and video production pipeline. My journey began in April 2020, focusing on visual storytelling and motion design[cite: 12, 13, 21].
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <span class="border border-zinc-800 px-4 py-2 text-xs font-bold uppercase tracking-widest">Blender</span>
+                    <span class="border border-zinc-800 px-4 py-2 text-xs font-bold uppercase tracking-widest">After Effects</span>
+                    <span class="border border-zinc-800 px-4 py-2 text-xs font-bold uppercase tracking-widest">DaVinci Resolve</span>
+                    <span class="border border-zinc-800 px-4 py-2 text-xs font-bold uppercase tracking-widest">Premiere Pro</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-40 px-8 md:px-20 text-center bg-zinc-950">
+        <h2 class="text-5xl md:text-[8rem] font-black uppercase tracking-tighter mb-10">Let's <span class="text-outline">Sync.</span></h2>
+        <a href="mailto:u956994gautam@gmail.com" class="text-2xl md:text-4xl font-bold hover:text-zinc-500 transition underline underline-offset-8">u956994gautam@gmail.com</a> [cite: 2]
+    </section>
+
+    <footer class="p-10 text-center text-[10px] text-zinc-800 font-bold uppercase tracking-[0.4em]">
+        © 2026 Aditya. Visual Systems.
+    </footer>
+
+</body>
+</html>
